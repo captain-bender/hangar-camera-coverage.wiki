@@ -2,4 +2,4 @@ To calculate the camera's Field of View (FOV) in degrees when the camera specifi
 Formula for Angular Field of View (AFOV)
 The AFOV is calculated using the following equation:
 
-$\AFOV=2\arctan\left( \frac{SensorDimension}{2FocalLength} \right)$
+$AFOV=2\arctan\left( \frac{SensorDimension}{2FocalLength} \right)$
